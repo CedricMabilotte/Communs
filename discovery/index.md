@@ -1,8 +1,8 @@
 # Veille — index
 
-Derniere passe : 2026-11-23
+Derniere passe : 2026-11-30
 
-- [Candidats du 2026-11-23](candidats-2026-11-23.md)
+- [Candidats du 2026-11-30](candidats-2026-11-30.md)
 - [Angles morts du corpus](angles-morts.md)
 - [Santé des sources](sources-sante.md)
 - [Pipeline — spec et conventions](PIPELINE.md)

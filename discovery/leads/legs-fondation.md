@@ -2,7 +2,7 @@
 slug: legs-fondation
 nom: Legs Fondation
 cree: '2026-05-28'
-dernier_repere: '2026-08-31'
+dernier_repere: '2026-11-30'
 score_cumule: 8
 sources_vues:
 - source: fondation-du-patrimoine
