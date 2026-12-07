@@ -2,7 +2,7 @@
 slug: ofs-foncier-solidaire-france
 nom: OFS Foncier Solidaire France
 cree: '2026-05-27'
-dernier_repere: '2026-11-09'
+dernier_repere: '2026-12-07'
 score_cumule: 14
 sources_vues:
 - source: foncier-solidaire
