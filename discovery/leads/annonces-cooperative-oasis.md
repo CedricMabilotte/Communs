@@ -2,7 +2,7 @@
 slug: annonces-cooperative-oasis
 nom: Annonces Coopérative Oasis
 cree: '2026-09-28'
-dernier_repere: '2026-11-16'
+dernier_repere: '2026-12-15'
 score_cumule: 3
 sources_vues:
 - source: cooperative-oasis
