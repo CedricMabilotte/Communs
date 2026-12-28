@@ -2,7 +2,7 @@
 slug: carte-france
 nom: Carte France
 cree: '2026-11-23'
-dernier_repere: '2026-12-07'
+dernier_repere: '2026-12-28'
 score_cumule: 4
 sources_vues:
 - source: cooperative-oasis
